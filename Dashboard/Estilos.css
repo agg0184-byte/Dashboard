@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+ body {
+    background-color: rgb(17, 17, 17);
+    color: aliceblue;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ .card {
+    background-color:rgb(12, 20, 20) ;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px;
+    border-radius: 12px;
+
+ }
+
+ .avatar-contenedor {
+    position: absolute;
+ }
+
+ .insignia{
+    position: relative;
+    top: 90px;
+  left: 70px;
+  padding: 3px 8px;    
+  border-radius: 12px;       
+ }
+ .head {
+    background: linear-gradient(20deg, #1a1f29, #313744) ;
+    background: linear-gradient(to bottom, #313744, #1a1f29);
+    padding: 40px 0;
+    border-radius: 15px;
+ }
+
+ .naveg{
+    :hover {
+        color: rgb(0, 195, 255)
+    };
+ }
+
+ .desafio{
+     border-collapse: collapse;
+    
+ }
+
+ .td{
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 80px;
+
+ }
+
+tr:nth-child(odd) td:nth-child(odd),
+  tr:nth-child(even) td:nth-child(even) {
+    background-color: #cccccc; 
+     font-size: 80px;
+  }
+
+  tr:nth-child(odd) td:nth-child(even),
+  tr:nth-child(even) td:nth-child(odd) {
+    background-color: #000000;
+     font-size: 80px;
+  }

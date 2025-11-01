@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User-Dashboard</title>
+    <link rel="stylesheet" href="Estilos.css">
+   
+</head>
+<body>
+   
+<header class="head"><h1 style="text-align: center;">Dashboard del jugador</h1></header> <br>
+
+<nav class="naveg">
+<ul>
+<li><a href="#Perfil">Perfil</a></li>
+<li><a href="#Estadísticas">Estadísticas</a></li>
+<li><a href="#Configuración">Configuración</a></li>
+<li><a href="#">Ajedrez</a></li>
+</ul>
+</nav>
+
+<main>
+<section id="Perfil" class="card">
+<h1>Perfil</h1>
+<div class="avatar">
+<img src="Imagenes/TCRS_Reserve_Recon.jpg" class="avatar-contenedor">
+</section>
+
+<div>
+<img src="Imagenes/bae735659600187dbe7d41ecfef3b6ed9e308c75-removebg-preview.png" class="insignia">
+</div>
+
+<section id="Estadísticas"></section>
+<h2>Estadísticas de Partida</h2>
+
+<table border="1">
+<thead>
+    <tr>
+    <th colspan="7" rowspan="2">Tabla de estadísticas</th>
+    </tr>
+</thead>
+
+    <tr>
+    <th rowspan="4" >Modo de juego <br>
+    <br>Lobo solitario<br>
+    <br>Escuadrones<br>
+    <br>Conta la IA<br>
+    
+    </th>
+    <th>Victorias</th>
+    <th>Derrotas</th>
+    <th>Winrate</th>
+    <th>K/D Ratio</th>
+    <th>Tiempo total Jugado</th>
+    </tr>
+
+    
+
+
+
+    <tr>
+    <td>250</td>
+    <td>235</td>
+    <td>4.0</td>
+    <td>1.06</td>
+    <td>20 Horas</td>
+    </tr>
+
+    <tr>
+    <td>320</td>
+    <td>260</td>
+    <td>2.13</td>
+    <td>1.38</td>
+    <td>63 Horas</td>
+    </tr>
+
+    <tr>
+    <td>90</td>
+    <td>17</td>
+    <td>5.29</td>
+    <td>9.0</td>
+    <td>23 Horas</td>
+    </tr>
+</tbody>
+</table>
+</section>
+
+<h2>INVENTARIO:</h2>
+<dl>
+<dt><mark style="background-color: red;"><strong>RAYGUN</strong></mark></dt>
+<dd>Es un arma realmente precisa, la Raygun puede cargar 20 balas en un cargador normal y 40 en un cargador de la versión mejorada.</dd><br>
+
+<dt><mark style="background-color: rgb(255, 123, 0);"><strong>CARGAS EXOTÉRMICAS (x2)</strong></mark></dt><br>
+ <img src="Imagenes/news_thermite_gadget_203928.jpg"><br>
+ <dt>La reacción exotérmica de esta carga permite abrirse paso por superficies reforzadas con metal o acero</dt><br>
+
+ <dt><mark style="background-color: rgb(10, 204, 211);"><strong>ESTIMULANTES (x3)</strong></mark></dt><br>
+ <img src="Imagenes/Stims.webp"><br>
+ <dd>El estimulante es un equipamiento táctico con dos efectos principales: 
+<ul>
+<li>Regeneración de salud</li>
+<li>Recarga del esprint táctico</li></dd>
+</dl>
+</ul>
+
+
+<section id="Configuración" class="card">
+
+<h2 style="text-align: center;"><strong>Configuración de la cuenta</strong></h2><br>
+
+<form>
+<label for="email">Correo electrónico del usuario:</label>
+<input type="email" id="email" required autocomplete="email"><br>
+
+<br><label for="fecha">Fecha de nacimiento:</label>
+<input type="date" id="fecha" required autocomplete="fecha"><br>
+
+<br><label for="volumen">Volumen del juego:</label>
+<input type="range" id="Volumen" min="0" max="100" value="50" step="10" required autocomplete="Volumen"><br>
+
+<br><label for="color">Fondo del Perfil</label>
+<input type="color" id="color" required autocomplete="color"><br>
+
+<br><label for="contraseña">Contraseña (Cuatro dígitos solo):</label>
+<input type="password" id="contraseña" maxlength="4" pattern="^[0-9]{4}$" required autocomplete="contraseña"><br>
+
+<br><label for="términos">Acepto los términos y condiciones:</label>
+<input type="checkbox" id="términos" required autocomplete="términos"><br>
+
+<br><label for="subir">Entregar formulario:</label>
+<input type="submit" id="subir"> 
+</form>
+
+</section>
+
+<section >
+<h2><strong>Tablero de desafíos</strong></h2>
+<table id="desafio">
+<tbody>
+
+<tr id="tr">
+<td>♖</td><td>♘</td><td>♗</td><td>♕</td><td>♔</td><td>♗</td><td>♘</td><td>♖</td>
+    <tr>
+        <td>♙</td><td>♙</td><td>♙</td><td>♙</td><td>♙</td><td>♙</td><td>♙</td><td>♙</td>
+      </tr>
+     
+      <tr><td>­</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>­</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>­</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>­</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      
+      <tr>
+        <td>♟</td><td>♟</td><td>♟</td><td>♟</td><td>♟</td><td>♟</td><td>♟</td><td>♟</td>
+      </tr>
+     
+      <tr>
+        <td>♜</td><td>♞</td><td>♝</td><td>♛</td><td>♚</td><td>♝</td><td>♞</td><td>♜</td>
+</tr>
+
+</tbody>
+
+
+</table>
+
+
+</section>
+</main>
+
+
+
+
+
+
+</body>
+</html>
